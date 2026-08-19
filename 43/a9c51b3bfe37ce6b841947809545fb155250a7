@@ -1,0 +1,14 @@
+README.md
+  h_247d0bda06f7bb 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "43a9c51b3bfe37ce6b841947809545fb155250a7",
+  "prompts": {},
+  "humans": {
+    "h_247d0bda06f7bb": {
+      "author": "alan <nascimentoalankst@gmail.com>"
+    }
+  }
+}
